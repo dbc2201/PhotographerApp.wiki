@@ -1,1 +1,3 @@
 Welcome to the PhotographerApp wiki!
+
+This project aims that will be developed will help the client achieve their objectives. Which are to provide services like photographer easily and in their budget . This will be achieved simply by the mobile application that will make through which photographers will be available to the user according to their need, they can book them and communicate with the studio extremely easy. Talking about communication, the mobile application with the “push” feature will allow the administrator to send notiﬁcations to the users’ phone about new studio in their area, oﬀers in the seasons, or just advertising the some studios.
